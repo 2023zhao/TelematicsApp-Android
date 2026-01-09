@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1381933150",
+    "project_id": "projecta-cf622",
+    "storage_bucket": "projecta-cf622.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1381933150:android:e8a51cef9f208e570394cf",
+        "android_client_info": {
+          "package_name": "com.telematics.zenroad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmvrd8q3yYs46b7_9Y7Mz_2QNP2B1ItTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

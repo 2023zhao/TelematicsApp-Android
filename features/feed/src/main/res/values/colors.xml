@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorRedText">#e32626</color>
+    <color name="colorGreenText">#54c751</color>
+    <color name="colorYellowText">#fedb41</color>
+    <color name="colorOrangeText">#ff7e00</color>
+
+
+    <!-- Route map colors-->
+    <color name="colorPhoneUsage">#0000FF</color>
+
+    <!-- Route map colors-->
+    <color name="colorSpeedTypeMid">#ffd42d</color>
+    <color name="colorSpeedTypeHigh">#FF0C0C</color>
+    <color name="colorSpeedTypeNormal">#54c751</color>
+
+</resources>

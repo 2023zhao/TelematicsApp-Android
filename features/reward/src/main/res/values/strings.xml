@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daily_limit_placeholder">Daily limit: %1$s</string>
+    <string name="leaderboard_streak_deceleration">Deceleration</string>
+    <string name="leaderboard_streak_cornering">Cornering</string>
+    <string name="leaderboard_streak_acceleration">Acceleration</string>
+    <string name="leaderboard_streak_phone">Phone usage</string>
+
+
+
+    <string name="acceleration_card_title">Trips Without Harsh Acceleration</string>
+    <string name="braking_card_title">Trips Without Hard Braking</string>
+    <string name="cornering_card_title">Trips Without Hard Cornering</string>
+    <string name="distraction_card_title">Trips Without Distraction</string>
+    <string name="speeding_card_title">Trips Without Speeding</string>
+    <string name="phone_card_title">Trips Without Phone Usage</string>
+    <string name="current_duration_placeholder">You haven\'t had a current yet</string>
+    <string name="best_duration_placeholder">You haven\'t had a best yet</string>
+
+    <string name="dashboard_new_km">km</string>
+    <string name="dashboard_new_mi">mi</string>
+</resources>

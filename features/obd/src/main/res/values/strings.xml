@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="obd_no_vehicles_error">You cars list is empty</string>
+    <string name="obd_car_last_session_never">Not Connected</string>
+    <string name="obd_car_last_session_min">Connected (%dm ago)</string>
+    <string name="obd_car_last_session_hours">Connected  (%dh ago)</string>
+    <string name="obd_car_last_session_days">Connected (%dd ago)</string>
+    <string name="obd_search">Search</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="obd_help_link">http://help.telematicssdk.com/en/articles/4170881-obd-settings</string>
+    <string name="app_name">YOUR_LABEL</string>
+    <string name="settings_view_set_image_dialog_msg">To upload the image(s) you can capture it with Camera or choose from the device Gallery</string>
+    <string name="settings_view_take_a_picture">Camera</string>
+    <string name="settings_view_from_gallery">Gallery</string>
+    <string name="account_access_permission_msg">Please allow access to camera and media</string>
+    <string name="retry">Retry</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="obd_ble_error">Your devices do not support BLE</string>
+    <string name="obd_internet_error">Your internet connection is unstable.</string>
+    <string name="odb_device_number">Device number: %1$s</string>
+    <string name="odb_policy_number">Policy number: %1$s</string>
+    <string name="odb_1_300_824_227">1 300 824 227</string>
+
+</resources>

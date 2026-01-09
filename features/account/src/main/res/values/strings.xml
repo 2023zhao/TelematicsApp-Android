@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_email">Email:</string>
+    <string name="account_phone">Phone:</string>
+    <string name="account_not_specified">Not specified</string>
+    <string name="account_user_card_birthday">Birthday:\n%1$s</string>
+    <string name="account_user_card_address">Address:\n%1$s</string>
+    <string name="app_name">YOUR_LABEL</string>
+    <string name="settings_view_set_image_dialog_msg">To upload the image(s) you can capture it with Camera or choose from the device Gallery</string>
+    <string name="settings_view_take_a_picture">Camera</string>
+    <string name="settings_view_from_gallery">Gallery</string>
+    <string name="account_access_permission_msg">Please allow access to camera and media</string>
+    <string name="retry">Retry</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="obd_search">Search</string>
+    <string name="are_you_sure">Are you sure?</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="acc_wizard_birthday">BIRTHDAY</string>
+
+</resources>

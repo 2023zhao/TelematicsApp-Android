@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--FEED-->
+    <string name="trip_details_braking">Braking</string>
+    <string name="trip_details_acceleration">Acceleration</string>
+    <string name="trip_details_cornering">Cornering</string>
+    <string name="trip_details_phone_usage">Phone usage</string>
+    <string name="dialog_events_delete_trip">Delete this trip?</string>
+    <string name="dialog_events_hide_trip">Hide this trip?</string>
+    <string name="progress_trip_type_driver">Driver</string>
+    <string name="progress_trip_type_passenger">Passenger</string>
+    <string name="progress_trip_type_bus">Bus</string>
+    <string name="progress_trip_type_motorcycle">Motorcycle</string>
+    <string name="progress_trip_type_train">Train</string>
+    <string name="progress_trip_type_taxi">Taxi</string>
+    <string name="progress_trip_type_bicycle">Bicycle</string>
+    <string name="progress_trip_type_other">Other</string>
+    <string name="are_you_sure">Are you sure?</string>
+
+    <!--ERRORS-->
+    <string name="server_error_error">Service is temporarily unavailable.</string>
+    <string name="link_open_error">Can\'t open the link.</string>
+
+    <!-- Account Wizard Profile -->
+    <string name="dashboard_new_mi">mi</string>
+    <string name="dashboard_new_km">km</string>
+
+    <!--TRIP DETAILS-->
+    <string name="trip_details_max_force">Max Force: %1$s m/s/s</string>
+    <string name="trip_details_km_h">Speed: %1$s km/h</string>
+    <string name="trip_details_mi_h">Speed: %1$s mi/h</string>
+
+    <!-- Account Wizard Profile -->
+    <string name="trip_details_thanks">"Thank you, we've received\n your feedback!"</string>
+    <string name="trip_details_error">"Your internet connection is unstable.\n Please, try again later."</string>
+
+    <string name="common_time_in_hm_format">%1$d:%2$02d</string>
+    <string name="progress_event_trip">Trip</string>
+</resources>

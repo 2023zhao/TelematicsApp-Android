@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorRedText">#e32626</color>
+    <color name="colorYellowText">#fedb41</color>
+    <color name="colorGreenText">#54c751</color>
+    <color name="colorOrangeText">#ff7e00</color>
+
+    <color name="colorDefButton">#54c751</color>
+    <color name="colorOrangeButton">#FF8400</color>
+
+</resources>

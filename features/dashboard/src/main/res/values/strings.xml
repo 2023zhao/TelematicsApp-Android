@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Account Wizard Profile -->
+    <string name="dashboard_new_start_driving_to_reveal_your_score">Start Driving to Reveal Your Score!</string>
+    <string name="dashboard_new_start_driving_to_reveal_your_score_alt">\?</string>
+
+    <string name="dashboard_new_overall_score">Overall Score</string>
+    <string name="dashboard_new_acceleration_score">Acceleration Score</string>
+    <string name="dashboard_new_braking_score">Braking Score</string>
+    <string name="dashboard_new_phone_dist_score">Phone Distraction Score</string>
+    <string name="dashboard_new_speeding_score">Speeding Score</string>
+    <string name="dashboard_new_cornering_score">Cornering Score</string>
+
+    <string name="dashboard_eco_fuel">Fuel</string>
+    <string name="dashboard_eco_tyres">Tyres</string>
+    <string name="dashboard_eco_brakes">Brakes</string>
+    <string name="dashboard_eco_cost">Cost of ownership</string>
+
+    <string name="dashboard_new_mi">mi</string>
+    <string name="dashboard_new_km">km</string>
+    <string name="dashboard_new_rank">Rank</string>
+    <string name="dashboard_new_mileage">Mileage</string>
+    <string name="dashboard_new_total_trips">Total Trips</string>
+    <string name="dashboard_new_quantity">quantity</string>
+    <string name="dashboard_new_hours">hours</string>
+    <string name="dashboard_new_time_driven">Time Driven</string>
+
+    <string name="template_km">%1$s km</string>
+    <string name="template_mi">%1$s mi</string>
+
+    <string name="template_km_h">%1$s km/h</string>
+    <string name="template_mi_h">%1$s mi/h</string>
+    <!--On Demand-->
+    <string name="on_demand_offline">Offline</string>
+    <string name="on_demand_online">Online</string>
+    <string name="on_demand_on_duty">On Duty</string>
+    <string name="on_demand_go_online"><u>Go Online</u></string>
+    <string name="on_demand_go_offline"><u>Go Offline</u></string>
+    <string name="on_demand_no_current_job">No current job</string>
+    <string name="on_demand_pause">PAUSE</string>
+    <string name="on_demand_resume">RESUME</string>
+    <string name="on_demand_start">START</string>
+
+
+</resources>

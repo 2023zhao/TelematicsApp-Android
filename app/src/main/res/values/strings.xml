@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="login_screen_policy">Privacy Policy</string>
+    <string name="login_screen_change_reg_type_phone_number">Phone Number</string>
+    <string name="login_screen_change_reg_type_email">Email Address</string>
+    <string name="auth_error_empty_email">Email field must be filled</string>
+    <string name="auth_error_incorrect_email">Email address isn’t correct</string>
+    <string name="auth_error_empty_password">Password field must be filled</string>
+    <string name="auth_error_short_password">Password must be at least %d characters</string>
+    <string name="login_screen_phone_invalid">Phone number isn\'t correct.</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="auth_error_invalid_email_password">Invalid email or password</string>
+    <string name="auth_error_network">Check your network connection</string>
+    <string name="dialog_registration_confirm_proceed">This Login is not registered. Do you want to proceed registration with this Login?</string>
+    <string name="dialog_cancel">CANCEL</string>
+    <string name="dialog_confirm">OK</string>
+    <string name="verify_code_screen_message">Message with a code was sent to %1s\nEnter it in the field below</string>
+    <string name="auth_error_incorrect_verification_code">Invalid verification code</string>
+    <string name="auth_error_empty_verification_code">The code must be filled</string>
+    <!-- onboarding -->
+    <string name="onboarding_screen_1_title">Welcome to Damoov\'s Zenroad</string>
+    <string name="onboarding_screen_2_title">Open-source and Out-of-the-box</string>
+    <string name="onboarding_screen_3_title">Track that moves with Damoov!</string>
+    <string name="onboarding_screen_4_title">Prepare to get on the Telematics Track</string>
+
+    <string name="onboarding_screen_1_text">You\'re about to launch our demo app Zenroad running on Damoov\'s Telematics SDK.</string>
+    <string name="onboarding_screen_2_text">Zenroad is open-source and available for customization at no cost. This means you can launch your Zenroad-like app almost instantly.</string>
+    <string name="onboarding_screen_3_text">We\'ve built a fully-featured Damoov\'s Telematics Suite to solve your needs in telematics tracking. We have it all: from plug&amp;play to complex, custom flows.</string>
+    <string name="onboarding_screen_4_text">Be sure to sign up at <a href="http://damoov.com/">damoov.com</a> to get in touch with us and see the full demo of the platform: SDK, API, Web-Interface and much more.</string>
+    <string name="lets_go">LET\'S GO</string>
+    <string name="next">NEXT</string>
+    <string name="auth_error_email_already_in_use">The email address is already in use by another account</string>
+    <string name="automatic">Automatic</string>
+    <string name="on_demand">On-demand</string>
+    <string name="disable">Disable</string>
+    <string name="nav_logout_question">Logout?</string>
+    <string name="nav_logout_yes">logout</string>
+    <string name="nav_logout_no">no</string>
+    <string name="link_open_error">Can\'t open the link.</string>
+    <string name="company_screen_invalid_code">Invite code is invalid</string>
+    <string name="dashboard_settings_company_id_success">You have successfully joined%1$s</string>
+    <string name="automatic_tracking">Automatic Tracking</string>
+    <string name="proceed_with_mode">Proceed with %s Mode</string>
+    <string name="on_demand_tracking">On-Demand Tracking</string>
+    <string name="tracking_disabled">Tracking Disabled</string>
+    <string name="on_demand_are_you_sure">Are you sure?\nAll your open jobs will be automatically completed.</string>
+    <string name="on_demand_switch">Switch to %s mode</string>
+    <string name="dialog_yes">YES</string>
+
+</resources>
